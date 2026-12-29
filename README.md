@@ -1,3 +1,5 @@
+# Daily LeetCode Practice
+
 Tracking my daily problem-solving practice — one **Python** problem and one **SQL** problem every day, with plain-English notes on how I approached each one.
 
 ## Progress Log
